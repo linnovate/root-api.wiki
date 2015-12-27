@@ -6,4 +6,6 @@
 nodejs?
 ```
 * **Install mongodb**
-```apt-get install mongodb``
+```
+apt-get install mongodb
+```
