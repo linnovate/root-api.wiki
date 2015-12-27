@@ -3,7 +3,8 @@
 
 * **install node**
 ```
-
+wget -qO- https://deb.nodesource.com/setup_4.x | sudo bash -
+sudo apt-get install --yes nodejs
 ```
 * **Install npm (version 2)**
 ```
