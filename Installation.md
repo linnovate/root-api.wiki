@@ -12,7 +12,11 @@ npm -g install npm@latest-2
 ```
 * **Install mongodb**
 ```
-apt-get install mongodb
+sudo apt-get install mongodb
+```
+* **Install git**
+```
+sudo apt-get install git
 ```
 * **Install elasticsearch**
 ```
