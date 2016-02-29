@@ -1,4 +1,4 @@
 Welcome to the icapi wiki!
 
-[[Installation]]
-[[Dockers]]
+1. [[Installation]]
+1. [[osx-dockers]]
