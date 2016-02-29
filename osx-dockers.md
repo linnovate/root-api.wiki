@@ -21,8 +21,14 @@ ea45a81f5112        elasticsearch       "/docker-entrypoint.s"   About an hour a
 docker exec  -it  $CONTAINER_ID  bash
 ```
 
-1. To rebuild the image   
+1. To build the containers on the virtualbox (read Dockerfile and execute contents)  
    ```
 docker-compose build
 ```
      
+1. To run the containers (
+   ```
+docker-compose start db 
+docker-compose start elastic
+docker-compose up api
+```
