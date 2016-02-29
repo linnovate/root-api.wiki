@@ -3,4 +3,4 @@
 ```
 docker-machine create --driver virtualbox default
 ```
-1.
+1. foo
