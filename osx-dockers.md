@@ -16,5 +16,13 @@ d910391b401a        icapi_api           "npm start"              24 minutes ago 
 ea45a81f5112        elasticsearch       "/docker-entrypoint.s"   About an hour ago   Up About an hour    9200/tcp, 9300/tcp         icapi_search_1
 ```
 
-1. To access instance by bash
-docker exec  -it  d910391b401a  bash     
+1. To access instance by bash  
+   ```
+docker exec  -it  $CONTAINER_ID  bash
+```
+
+1. To rebuild the image   
+   ```
+docker-compose build
+```
+     
