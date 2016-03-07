@@ -1,5 +1,9 @@
 ## Ubuntu 14-04
 
+* **node-gyp prerequisites**
+```
+sudo apt-get install build-essential 
+```
 
 * **install node**
 ```
@@ -24,11 +28,7 @@ git clone --branch 0.3 https://github.com/linnovate/icapi.git Desktop/icapi
 touch /home/--username--/.mean
 sudo npm install -g bower
 sudo npm install -g gulp
-sudo apt-get install build-essential 
 
---delete "postinstall": "node tools/scripts/postinstall.js" from package.json--
-cd Desktop/icapi/
-npm install
 node tools/scripts/postinstall.js
 
 
